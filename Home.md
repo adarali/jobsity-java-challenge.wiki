@@ -1,1 +1,1 @@
-Welcome to the jobsity-java-challenge wiki!
+[Java Challenge](https://github.com/adarali/jobsity-java-challenge/wiki/Java-Challenge)
